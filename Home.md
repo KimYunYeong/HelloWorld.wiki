@@ -1,4 +1,4 @@
 # HelloWorld Wiki
 
-- [기획서](Game-Design.md)
-- [기술 스택](Tech-Stack.md)
+- [기획서](Game-Design)
+- [기술 스택](Tech-Stack)
